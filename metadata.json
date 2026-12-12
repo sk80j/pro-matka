@@ -1,0 +1,6 @@
+{
+  "name": "PRO MATKA",
+  "description": "Luxury mobile-first number-game platform with real server-backed ledger, nine authentic game formats, Hindi and English localization, and a role-based admin control panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

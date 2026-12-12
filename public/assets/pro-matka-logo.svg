@@ -1,0 +1,250 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="pmLogoTitle pmLogoDesc">
+  <title id="pmLogoTitle">PRO MATKA Luxury Geometric Emblem</title>
+  <desc id="pmLogoDesc">Midnight obsidian and brushed gold geometric Matka vessel emblem crowned with a minimalist victory star and surrounded by a 10-digit precision numerical dial.</desc>
+  <defs>
+    <!-- Midnight Obsidian Deep Surface -->
+    <radialGradient id="pmObsidianBg" cx="38%" cy="28%" r="78%">
+      <stop offset="0%" stop-color="#1A1F2B" />
+      <stop offset="46%" stop-color="#0E1118" />
+      <stop offset="100%" stop-color="#06080C" />
+    </radialGradient>
+
+    <!-- Subtle Obsidian Center Well -->
+    <radialGradient id="pmObsidianCore" cx="50%" cy="42%" r="58%">
+      <stop offset="0%" stop-color="#171C27" />
+      <stop offset="68%" stop-color="#0B0E14" />
+      <stop offset="100%" stop-color="#05070A" />
+    </radialGradient>
+
+    <!-- Brushed Gold Primary Metallic Gradient (135deg) -->
+    <linearGradient id="pmGoldPrimary" x1="12%" y1="8%" x2="88%" y2="92%">
+      <stop offset="0%" stop-color="#FFF0B8" />
+      <stop offset="22%" stop-color="#E7C26A" />
+      <stop offset="50%" stop-color="#C8933B" />
+      <stop offset="76%" stop-color="#F2D180" />
+      <stop offset="100%" stop-color="#8C601D" />
+    </linearGradient>
+
+    <!-- Brushed Gold Bright Specular Highlight -->
+    <linearGradient id="pmGoldBright" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF6D2" />
+      <stop offset="38%" stop-color="#E8C46D" />
+      <stop offset="100%" stop-color="#B9832F" />
+    </linearGradient>
+
+    <!-- Brushed Gold Shaded Facet (Right / Depth Plane) -->
+    <linearGradient id="pmGoldDeep" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D29E45" />
+      <stop offset="52%" stop-color="#9A6B22" />
+      <stop offset="100%" stop-color="#6B4612" />
+    </linearGradient>
+
+    <!-- Fine Hairline Gold Ring Gradient -->
+    <linearGradient id="pmGoldHairline" x1="18%" y1="0%" x2="82%" y2="100%">
+      <stop offset="0%" stop-color="#FDE8A6" stop-opacity="0.92" />
+      <stop offset="50%" stop-color="#C59038" stop-opacity="0.52" />
+      <stop offset="100%" stop-color="#F4D384" stop-opacity="0.88" />
+    </linearGradient>
+
+    <!-- Ambient Gold Aura behind Emblem -->
+    <radialGradient id="pmGoldGlow" cx="50%" cy="48%" r="42%">
+      <stop offset="0%" stop-color="#E6BE63" stop-opacity="0.16" />
+      <stop offset="55%" stop-color="#C8933B" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#C8933B" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Subtle Brushed Satin Micro-Grain Overlay -->
+    <pattern id="pmBrushedSheen" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-24)">
+      <line x1="0" y1="0" x2="8" y2="0" stroke="#FFF4CE" stroke-opacity="0.035" stroke-width="1" />
+    </pattern>
+
+    <!-- Subtle Elevation Shadow for Geometric Gold Assembly -->
+    <filter id="pmEmblemShadow" x="-12%" y="-12%" width="124%" height="124%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity="0.62" />
+    </filter>
+  </defs>
+
+  <!-- 1. Full-Bleed Midnight Obsidian Ground -->
+  <rect width="512" height="512" fill="url(#pmObsidianBg)" />
+  <rect width="512" height="512" fill="url(#pmBrushedSheen)" />
+  <circle cx="256" cy="256" r="218" fill="url(#pmGoldGlow)" />
+
+  <!-- 2. Architectural Octagonal Bevel Frame -->
+  <polygon
+    points="154,30 358,30 482,154 482,358 358,482 154,482 30,358 30,154"
+    fill="none"
+    stroke="url(#pmGoldPrimary)"
+    stroke-width="4"
+    stroke-linejoin="miter"
+    opacity="0.92"
+  />
+  <polygon
+    points="162,44 350,44 468,162 468,350 350,468 162,468 44,350 44,162"
+    fill="none"
+    stroke="url(#pmGoldHairline)"
+    stroke-width="1.4"
+    stroke-linejoin="miter"
+    opacity="0.58"
+  />
+
+  <!-- 3. 10-Digit Precision Numerical Dial (0-9 Matka Index Ring) -->
+  <circle
+    cx="256"
+    cy="256"
+    r="188"
+    fill="none"
+    stroke="url(#pmGoldHairline)"
+    stroke-width="1.5"
+    stroke-dasharray="4 7"
+    opacity="0.55"
+  />
+  <circle
+    cx="256"
+    cy="256"
+    r="176"
+    fill="none"
+    stroke="url(#pmGoldHairline)"
+    stroke-width="1.1"
+    opacity="0.32"
+  />
+
+  <!-- 10 Calibrated Radial Numerical Index Ticks (Every 36° representing digits 0-9) -->
+  <g stroke="url(#pmGoldBright)" stroke-linecap="square" opacity="0.88">
+    <line x1="256" y1="62" x2="256" y2="76" stroke-width="2.8" />
+    <line x1="256" y1="62" x2="256" y2="75" stroke-width="2.2" transform="rotate(36 256 256)" />
+    <line x1="256" y1="62" x2="256" y2="75" stroke-width="2.2" transform="rotate(72 256 256)" />
+    <line x1="256" y1="62" x2="256" y2="75" stroke-width="2.2" transform="rotate(108 256 256)" />
+    <line x1="256" y1="62" x2="256" y2="75" stroke-width="2.2" transform="rotate(144 256 256)" />
+    <line x1="256" y1="62" x2="256" y2="76" stroke-width="2.8" transform="rotate(180 256 256)" />
+    <line x1="256" y1="62" x2="256" y2="75" stroke-width="2.2" transform="rotate(216 256 256)" />
+    <line x1="256" y1="62" x2="256" y2="75" stroke-width="2.2" transform="rotate(252 256 256)" />
+    <line x1="256" y1="62" x2="256" y2="75" stroke-width="2.2" transform="rotate(288 256 256)" />
+    <line x1="256" y1="62" x2="256" y2="75" stroke-width="2.2" transform="rotate(324 256 256)" />
+  </g>
+
+  <!-- Subtle East & West Cardinal Precision Diamonds -->
+  <g fill="url(#pmGoldBright)" opacity="0.9">
+    <polygon points="74,256 82,250 90,256 82,262" />
+    <polygon points="422,256 430,250 438,256 430,262" />
+  </g>
+
+  <!-- 4. Core Emblem Assembly (Victory Star + Architectural Crown + Faceted Geometric Matka) -->
+  <g filter="url(#pmEmblemShadow)">
+    <!-- 4a. Victory 4-Point North Star Apex -->
+    <polygon
+      points="256,82 263,103 284,110 263,117 256,138 249,117 228,110 249,103"
+      fill="url(#pmGoldBright)"
+    />
+    <polygon
+      points="256,82 263,103 284,110 256,110"
+      fill="#FFF8DC"
+      opacity="0.65"
+    />
+
+    <!-- 4b. Sleek 3-Peak Architectural Crown Crest -->
+    <!-- Left Crown Facet -->
+    <polygon
+      points="196,174 186,132 224,154 256,126 256,174"
+      fill="url(#pmGoldBright)"
+    />
+    <!-- Right Crown Facet (Shaded for 3D Bevel) -->
+    <polygon
+      points="256,126 288,154 326,132 316,174 256,174"
+      fill="url(#pmGoldDeep)"
+    />
+    <!-- Crown Sharp Rim Highlight -->
+    <polyline
+      points="186,132 224,154 256,126 288,154 326,132"
+      fill="none"
+      stroke="#FFF4CC"
+      stroke-width="2.2"
+      stroke-linejoin="miter"
+      opacity="0.82"
+    />
+    <!-- Crown Base Band -->
+    <rect x="196" y="168" width="120" height="8" rx="1.5" fill="url(#pmGoldPrimary)" />
+
+    <!-- 4c. Geometric Matka Vessel Neck & Collar Rim -->
+    <!-- Upper Flared Lip -->
+    <polygon
+      points="178,186 334,186 314,205 198,205"
+      fill="url(#pmGoldPrimary)"
+    />
+    <line x1="181" y1="188" x2="331" y2="188" stroke="#FFF6D6" stroke-width="2" opacity="0.8" />
+    <!-- Recessed Neck Collar -->
+    <polygon
+      points="198,205 314,205 304,220 208,220"
+      fill="url(#pmGoldDeep)"
+    />
+
+    <!-- 4d. Faceted Geometric Matka Vessel Body -->
+    <!-- Outer Architectural Silhouette (Left Lit Plane + Right Shaded Plane) -->
+    <polygon
+      points="208,220 256,220 256,406 184,406 134,344 134,274"
+      fill="url(#pmGoldBright)"
+    />
+    <polygon
+      points="256,220 304,220 378,274 378,344 328,406 256,406"
+      fill="url(#pmGoldDeep)"
+    />
+
+    <!-- Inner Midnight Obsidian Chamber Cutout (Creates Sleek Sculpted Vessel Wall) -->
+    <polygon
+      points="218,236 294,236 356,281 356,338 314,390 198,390 156,338 156,281"
+      fill="url(#pmObsidianCore)"
+      stroke="url(#pmGoldPrimary)"
+      stroke-width="2.5"
+      stroke-linejoin="miter"
+    />
+
+    <!-- Geometric Shoulder Facet Lines on Vessel Frame -->
+    <line x1="208" y1="220" x2="218" y2="236" stroke="#FFF4CE" stroke-width="1.6" opacity="0.65" />
+    <line x1="304" y1="220" x2="294" y2="236" stroke="#F0CC78" stroke-width="1.6" opacity="0.55" />
+    <line x1="134" y1="274" x2="156" y2="281" stroke="#FFF4CE" stroke-width="1.6" opacity="0.6" />
+    <line x1="378" y1="274" x2="356" y2="281" stroke="#D9A74D" stroke-width="1.6" opacity="0.45" />
+    <line x1="134" y1="344" x2="156" y2="338" stroke="#E5BE67" stroke-width="1.6" opacity="0.5" />
+    <line x1="378" y1="344" x2="356" y2="338" stroke="#9A6B22" stroke-width="1.6" opacity="0.55" />
+
+    <!-- Vessel Pedestal Base Plinth -->
+    <polygon
+      points="192,406 320,406 306,422 206,422"
+      fill="url(#pmGoldPrimary)"
+    />
+    <line x1="196" y1="408" x2="316" y2="408" stroke="#FFF5D4" stroke-width="1.6" opacity="0.7" />
+
+    <!-- 4e. Precision Numerical Core inside Matka Chamber (Diamond Reticle + 3-Digit Pana Bars) -->
+    <!-- Outer Diamond Reticle -->
+    <polygon
+      points="256,254 316,312 256,370 196,312"
+      fill="none"
+      stroke="url(#pmGoldPrimary)"
+      stroke-width="3.2"
+      stroke-linejoin="miter"
+    />
+    <!-- Inner Fine Diamond Accent -->
+    <polygon
+      points="256,268 302,312 256,356 210,312"
+      fill="none"
+      stroke="url(#pmGoldHairline)"
+      stroke-width="1.2"
+      opacity="0.7"
+    />
+
+    <!-- Stylized Geometric Monogram / Precision Numeric Core ("M" Pillar Geometry + 3 Pana Dots) -->
+    <!-- Precision M-Prism Architectural Chevrons -->
+    <path
+      d="M 225 330 L 225 294 L 241 294 L 256 312 L 271 294 L 287 294 L 287 330 L 276 330 L 276 306 L 256 328 L 236 306 L 236 330 Z"
+      fill="url(#pmGoldBright)"
+    />
+    <!-- Subtle Left/Right Chamber Horizon Axis Lines (Numerical Balance Marks) -->
+    <line x1="168" y1="312" x2="188" y2="312" stroke="url(#pmGoldBright)" stroke-width="2.4" />
+    <line x1="324" y1="312" x2="344" y2="312" stroke="url(#pmGoldBright)" stroke-width="2.4" />
+
+    <!-- Three Precision Pana Diamonds (Representing 3-Digit Pana Combination) -->
+    <g fill="url(#pmGoldBright)">
+      <polygon points="240,342 244,338 248,342 244,346" />
+      <polygon points="252,342 256,338 260,342 256,346" />
+      <polygon points="264,342 268,338 272,342 268,346" />
+    </g>
+  </g>
+</svg>

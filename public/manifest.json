@@ -1,0 +1,26 @@
+{
+  "id": "/",
+  "name": "PRO MATKA",
+  "short_name": "PRO MATKA",
+  "description": "Luxury mobile-first number-game platform with server-backed ledger and instant alerts.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#12070C",
+  "theme_color": "#12070C",
+  "icons": [
+    {
+      "src": "/assets/aistudio/Gemini_Generated_Image_7ti1rt7ti1rt7ti1_3275778d.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/aistudio/Gemini_Generated_Image_7ti1rt7ti1rt7ti1_3275778d.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
